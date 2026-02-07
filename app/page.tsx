@@ -13,14 +13,14 @@ export default function Home() {
     <main className="bg-[#f5f2ed] text-gray-900 overflow-hidden scroll-smooth">
       {/* NAVBAR */}
       <header className="fixed top-0 left-0 w-full bg-[#f5f2ed] shadow-md z-50">
-        <div className="flex justify-between items-center px-4 md:px-8 py-3 md:py-4">
+        <div className="flex flex-col md:flex-row justify-between items-center px-4 md:px-8 py-3 md:py-4">
           {/* Brand / Name */}
-          <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#0f4c5c]">
+          <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#0f4c5c] mb-2 md:mb-0">
             Dr. Maya Reynolds
           </h2>
 
           {/* Navigation Links */}
-          <nav className="hidden md:flex space-x-6 text-gray-800 font-medium">
+          <nav className="flex flex-wrap justify-center md:justify-end gap-4 md:gap-6 text-gray-800 font-medium">
             <a href="#About" className="hover:text-[#0f4c5c]">
               About
             </a>
@@ -36,7 +36,6 @@ export default function Home() {
           </nav>
         </div>
       </header>
-
       {/* HERO SECTION */}
       <section className="min-h-screen flex flex-col md:flex-row items-center justify-center px-6 bg-gradient-to-br from-[#e6f2f1] to-[#f5f2ed] pt-24 gap-12">
         {/* Left Side - Image */}
