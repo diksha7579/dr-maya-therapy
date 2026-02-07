@@ -13,11 +13,14 @@ export default function Home() {
     <main className="bg-[#f5f2ed] text-gray-900 overflow-hidden scroll-smooth">
       {/* NAVBAR */}
       <header className="fixed top-0 left-0 w-full bg-[#f5f2ed] shadow-md z-50">
-        <div className="flex justify-between items-center px-8 py-4">
-          <h2 className="text-xl font-bold text-[#0f4c5c]">
+        <div className="flex justify-between items-center px-4 md:px-8 py-3 md:py-4">
+          {/* Brand / Name */}
+          <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-[#0f4c5c]">
             Dr. Maya Reynolds
           </h2>
-          <nav className="space-x-6 text-gray-800 font-medium">
+
+          {/* Navigation Links */}
+          <nav className="hidden md:flex space-x-6 text-gray-800 font-medium">
             <a href="#About" className="hover:text-[#0f4c5c]">
               About
             </a>
@@ -114,7 +117,7 @@ export default function Home() {
               {/* Image */}
               <div className="mb-6">
                 <Image
-                  src="/images/panic.jpg" 
+                  src="/images/panic.jpg"
                   alt="Anxiety & Panic"
                   width={300}
                   height={200}
@@ -154,7 +157,7 @@ export default function Home() {
               {/* Image */}
               <div className="mb-6">
                 <Image
-                  src="/images/stress.jpg" 
+                  src="/images/stress.jpg"
                   alt="Anxiety & Panic"
                   width={300}
                   height={200}
